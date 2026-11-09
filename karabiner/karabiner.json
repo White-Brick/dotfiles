@@ -5,7 +5,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Mouse Button3 → Control + Up Arrow",
+                        "description": "Mouse Button3 → Option + Control + Up Arrow",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -24,7 +24,7 @@
                                 "to": [
                                     {
                                         "key_code": "up_arrow",
-                                        "modifiers": ["left_control"]
+                                        "modifiers": ["option", "left_control"]
                                     }
                                 ],
                                 "type": "basic"
