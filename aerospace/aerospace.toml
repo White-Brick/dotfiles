@@ -371,6 +371,11 @@ run = ['layout floating']
 if.app-id = 'com.apple.iBooksX'
 run = ['layout floating']
 
+# TinyCast
+[[on-window-detected]]
+if.app-id = 'com.abueammar.tinycast'
+run = ['layout floating']
+
 ####################
 #system floating applications
 ####################
