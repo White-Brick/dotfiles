@@ -2,7 +2,7 @@
 *
 
 !.gitignore
-!README.md
+!/README.md
 
 # Un-ignore the folders leading to config directory
 # Aerospace
@@ -47,11 +47,9 @@ tmux/plugins/
 !opencode/
 !opencode/.gitignore
 !opencode/opencode.json
-!opencode/oh-my-openagent.jsonc
 !opencode/AGENTS.md
 !opencode/plugins/
 !opencode/plugins/rtk.ts
-!opencode/plugins/runcat-usage.ts
 
 # RunCat Neo integrations
 # Codex hooks.json 含本机绝对路径，不追踪
