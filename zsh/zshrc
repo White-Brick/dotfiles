@@ -171,7 +171,6 @@ if [[ -x /opt/homebrew/bin/brew ]]; then
 fi
 path=(
   "$HOME/.local/bin"
-  "$HOME/.antigravity/antigravity/bin"
   "$HOME/.opencode/bin"
   $path
 )
