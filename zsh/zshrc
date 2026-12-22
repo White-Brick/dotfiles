@@ -217,6 +217,9 @@ if [[ -n "${KITTY_WINDOW_ID:-}" ]]; then
   export OPENTUI_NOTIFICATION_PROTOCOL=osc99
 fi
 
+# 禁用 agy-cli 的 macOS Option-as-Alt 字符归一化，避免中文输入 “ 或 ‘ 误触 Alt+[ / Alt+]
+export AGY_CLI_MAC_OPTION_AS_ALT=0
+
 # tmux: 在目录变化时通知 tmux 更新 pane_current_path
 if [[ -n "$TMUX" ]]; then
   function _tmux_update_pane_path() {
